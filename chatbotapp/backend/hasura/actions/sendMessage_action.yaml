@@ -1,0 +1,11 @@
+type: mutation
+name: sendMessage
+arguments:
+  - name: chat_id
+    type: uuid!
+  - name: content
+    type: String!
+output_type: SendMessageOutput
+handler:
+  kind: webhook
+  url: https://<your-n8n-url>/webhook/send-message

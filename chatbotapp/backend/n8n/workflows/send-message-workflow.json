@@ -1,0 +1,16 @@
+{
+  "name": "Send Message Workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "send-message",
+        "method": "POST"
+      },
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [240, 300]
+    }
+  ],
+  "connections": {}
+}
